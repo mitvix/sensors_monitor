@@ -113,6 +113,5 @@ Nenhuma ;-)
 Be happy! 
 
 ---
----
 
 *Feito com Rust e um toque do Exterminador(AI).*
