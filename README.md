@@ -115,4 +115,4 @@ Be happy!
 ---
 ---
 
-*Feito com ❤️ e Rust.*
+*Feito com Rust e um toque do Exterminador(AI).*
